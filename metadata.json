@@ -1,0 +1,6 @@
+{
+  "name": "LAL AI Smart Education",
+  "description": "Student learning companion for LAL Computer Institute, Nawabshah featuring an AI Study Assistant (English, Urdu, Roman Urdu), Digital Notes, MCQ Quizzes, and Study Timetable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
